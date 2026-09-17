@@ -13,12 +13,12 @@ public class IdleState : CharacterState
     {
         _timer = 0;
 
-        characterAI.NavMeshAgent.isStopped = true;
+        characterAI.Animator.SetInteger("state", 0);
     }
 
     public void Exit(CharacterAI characterAI)
     {
-        characterAI.Animator.SetInteger("state", 1);
+        
     }
 
 

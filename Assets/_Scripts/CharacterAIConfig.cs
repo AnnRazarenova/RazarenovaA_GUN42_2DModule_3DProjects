@@ -9,4 +9,7 @@ public class CharacterAIConfig : ScriptableObject
 
     public float minRandPoint;
     public float maxRandPoint;
+
+    public float stuckTime;
+    public float stuckMove;
 }

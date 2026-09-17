@@ -1,9 +1,12 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
 
 public class CharacterAI : MonoBehaviour
 {
+    public event Action<int> OnCountChangeText;
+
     public StateMachine stateMachine;
     public CharacterStateID initialState;
 
@@ -54,7 +57,8 @@ public class CharacterAI : MonoBehaviour
     public void AddScore()
     {
         _collectedTreasureCount++;
-        Debug.Log(_collectedTreasureCount.ToString());
+
+        CountChangeText();
     }
 
     public void RemoveTreasure(Collectible treasure)
@@ -63,5 +67,10 @@ public class CharacterAI : MonoBehaviour
         {
             _treasures.Remove(treasure);
         }
+    }
+
+    public void CountChangeText()
+    {
+        OnCountChangeText?.Invoke(_collectedTreasureCount);
     }
 }

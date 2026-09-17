@@ -16,4 +16,6 @@ MonoBehaviour:
   idleTime: 1
   findDistant: 3
   minRandPoint: -2
-  maxRandPoint: 2
+  maxRandPoint: 4
+  stuckTime: 1
+  stuckMove: 0.1

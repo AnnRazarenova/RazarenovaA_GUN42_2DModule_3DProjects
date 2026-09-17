@@ -1461,7 +1461,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 652223351859625912, guid: 361ba28aab124f941b5bf2715133b950, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.77
+      value: 1.536
       objectReference: {fileID: 0}
     - target: {fileID: 652223351859625912, guid: 361ba28aab124f941b5bf2715133b950, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1526,6 +1526,7 @@ GameObject:
   - component: {fileID: 1365020905}
   - component: {fileID: 1365020904}
   - component: {fileID: 1365020903}
+  - component: {fileID: 1365020907}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -1617,6 +1618,20 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1365020907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1365020902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 906c39c9193aff145bff5ae1a168b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _characterAI: {fileID: 6982812146383753992}
+  _countText: {fileID: 1990863143}
 --- !u!1001 &1412517606
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4428,6 +4443,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   initialState: 0
+  _treasures: []
   _config: {fileID: 11400000, guid: dc035086ec117d643ad4454aac6b111a, type: 2}
 --- !u!4 &6983258932163619807
 Transform:
