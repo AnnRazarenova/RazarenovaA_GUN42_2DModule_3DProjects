@@ -1684,7 +1684,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _initialStateID: 0
-  _obstaclePoint: {fileID: 5427748696720110653}
+  _housePoint: {fileID: 5427748696720110653}
   _pathLeftPoint: {fileID: 748161069}
   _pathRightPoint: {fileID: 1718809066}
 --- !u!65 &978716941
